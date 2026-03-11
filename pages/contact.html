@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Technomasters Limited</title>
+    <meta name="description" content="Get in touch with Technomasters Limited for procurement quotations, tender inquiries, and partnership discussions.">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script>window.CURRENT_PAGE = 'contact';</script>
+</head>
+<body>
+
+<div class="loader" id="loader"><div class="spinner"></div></div>
+<div id="navbar-placeholder"></div>
+
+<!-- CONTACT CONTENT -->
+
+<div class="page-hero">
+    <div class="hero-pattern"></div>
+    <div class="page-hero-content">
+        <div class="breadcrumb">Home <i class="fas fa-chevron-right" style="font-size:.7rem;"></i> <span>Contact Us</span></div>
+        <h1>Get In Touch</h1>
+        <p>Ready to discuss your supply requirements? We respond to all tender inquiries and quotation requests within 24 hours on business days.</p>
+    </div>
+</div>
+
+<div class="contact-page">
+    <div class="contact-container">
+        <div class="contact-info fade-in">
+            <span class="section-tag">Contact Details</span>
+            <h2>Start Your Procurement Journey</h2>
+            <p>Whether it's a request for quotation, a tender inquiry, or a partnership discussion, our team is ready to assist.</p>
+            <div class="contact-methods">
+                <div class="contact-method"><div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div><div class="contact-details"><h4>Head Office</h4><p>Ruiru, 2nd Floor<br>Muthiga Road, Ruiru 00200, Kenya</p></div></div>
+                <div class="contact-method"><div class="contact-icon"><i class="fas fa-phone-alt"></i></div><div class="contact-details"><h4>Phone / WhatsApp</h4><p>+254 722 863 461 (Office)<br>+254 720 276 445 (WhatsApp)</p></div></div>
+                <div class="contact-method"><div class="contact-icon"><i class="fas fa-envelope"></i></div><div class="contact-details"><h4>Email</h4><p>info@tecnomasters.co.ke (General)<br>procurement@tecnomasters.co.ke (Tenders)</p></div></div>
+                <div class="contact-method"><div class="contact-icon"><i class="fas fa-clock"></i></div><div class="contact-details"><h4>Business Hours</h4><p>Monday – Friday: 8:00 AM – 5:00 PM<br>Saturday: 9:00 AM – 1:00 PM</p></div></div>
+            </div>
+        </div>
+
+        <div class="contact-form-container fade-in">
+            <h3>Send an Inquiry</h3>
+            <form id="contactForm" onsubmit="submitForm(event)">
+                <div class="form-row">
+                    <div class="form-group"><label>First Name *</label><input type="text" required placeholder="e.g. John"></div>
+                    <div class="form-group"><label>Last Name *</label><input type="text" required placeholder="e.g. Kamau"></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Email Address *</label><input type="email" required placeholder="john@company.co.ke"></div>
+                    <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+254 712 345 678"></div>
+                </div>
+                <div class="form-group"><label>Organisation / Company *</label><input type="text" required placeholder="Your Company or Agency Name"></div>
+                <div class="form-group"><label>Inquiry Type *</label>
+                    <select required>
+                        <option value="">Select inquiry type</option>
+                        <option value="quotation">Request for Quotation (RFQ)</option>
+                        <option value="tender">Tender / EOI Participation</option>
+                        <option value="framework">Framework Agreement Inquiry</option>
+                        <option value="partnership">Supplier Partnership</option>
+                        <option value="documents">Request Compliance Documents</option>
+                        <option value="general">General Inquiry</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>Supply Category</label>
+                    <select>
+                        <option value="">Select category (optional)</option>
+                        <option>General Supplies &amp; Office</option>
+                        <option>Construction Materials</option>
+                        <option>Medical &amp; Pharmaceutical</option>
+                        <option>Agricultural Supplies</option>
+                        <option>Energy &amp; Electrical</option>
+                        <option>ICT &amp; Technology</option>
+                        <option>Motor Vehicle Parts</option>
+                        <option>Food Supply</option>
+                        <option>Other / Multiple</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>Message / Requirements *</label><textarea rows="5" required placeholder="Describe your supply requirements, quantities, delivery location, and any relevant tender reference numbers..."></textarea></div>
+                <div class="form-group">
+                    <label>Attachments (Optional)</label>
+                    <div class="file-upload" onclick="document.getElementById('fileInput').click()">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <p>Drag &amp; drop or click to attach BOQ, specifications, or tender documents</p>
+                        <p style="font-size:.8rem;margin-top:.35rem;color:var(--text-light);">PDF, DOC, DOCX, XLS, XLSX — Max 10MB per file</p>
+                        <input type="file" id="fileInput" style="display:none" multiple accept=".pdf,.doc,.docx,.xls,.xlsx">
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:1.05rem;padding:1.1rem;">
+                    <i class="fas fa-paper-plane"></i> Submit Inquiry
+                </button>
+                <div class="success-message" id="successMsg">
+                    <i class="fas fa-check-circle" style="font-size:1.5rem;display:block;margin-bottom:.5rem;"></i>
+                    Thank you! Your inquiry has been received. Our team will respond within 24 business hours.
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="map-section">
+    <div class="map-container">
+        <h3 style="text-align:center;margin-bottom:1.5rem;font-size:1.8rem;">Find Our Head Office</h3>
+        <div class="map-placeholder">
+            <i class="fas fa-map-marked-alt"></i>
+            <p style="font-weight:600;font-size:1.1rem;">Ruiru Building</p>
+            <p>Muthiga Road, Ruiru, Kenya</p>
+            <a href="https://maps.google.com" target="_blank" class="btn btn-outline-dark" style="margin-top:1rem;"><i class="fas fa-directions"></i> Get Directions on Google Maps</a>
+        </div>
+    </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="../js/components.js"></script>
+</body>
+</html>

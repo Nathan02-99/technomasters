@@ -1,0 +1,34 @@
+<!-- SHARED NAVBAR -->
+<div class="nav-container" id="navbar">
+    <nav>
+        <a class="logo" href="home.html">
+            <div class="logo-icon"><i class="fas fa-layer-group"></i></div>
+            Technomasters Limited
+        </a>
+        <ul class="nav-links">
+            <li><a href="home.html"      data-page="home">Home</a></li>
+            <li><a href="about.html"     data-page="about">About Us</a></li>
+            <li><a href="services.html"  data-page="services">Services</a></li>
+            <li><a href="capability.html" data-page="capability">Capability</a></li>
+            <li><a href="portfolio.html" data-page="portfolio">Portfolio</a></li>
+            <li><a href="insights.html"  data-page="insights">Insights</a></li>
+            <li><a href="contact.html"   data-page="contact" class="nav-cta">Contact Us</a></li>
+        </ul>
+        <button class="mobile-menu" onclick="toggleDrawer()"><i class="fas fa-bars"></i></button>
+    </nav>
+</div>
+
+<!-- MOBILE DRAWER -->
+<div class="mobile-drawer" id="mobileDrawer">
+    <div class="drawer-overlay" onclick="toggleDrawer()"></div>
+    <div class="drawer-panel">
+        <button class="drawer-close" onclick="toggleDrawer()"><i class="fas fa-times"></i></button>
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="capability.html">Capability</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="insights.html">Insights</a>
+        <a href="contact.html" style="color:var(--secondary);font-weight:700;">Contact Us</a>
+    </div>
+</div>

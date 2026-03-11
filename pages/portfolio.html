@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Technomasters Limited</title>
+    <meta name="description" content="Technomasters Limited project portfolio – completed and active procurement contracts across East Africa.">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script>window.CURRENT_PAGE = 'portfolio';</script>
+</head>
+<body>
+
+<div class="loader" id="loader"><div class="spinner"></div></div>
+<div id="navbar-placeholder"></div>
+
+<!-- PORTFOLIO CONTENT -->
+
+<div class="page-hero">
+    <div class="hero-pattern"></div>
+    <div class="page-hero-content">
+        <div class="breadcrumb">Home <i class="fas fa-chevron-right" style="font-size:.7rem;"></i> <span>Portfolio</span></div>
+        <h1>Project Portfolio &amp; Track Record</h1>
+        <p>A selection of completed and ongoing engagements — each supported by formal completion letters and performance records from our clients.</p>
+    </div>
+</div>
+
+<div class="portfolio-page">
+    <div class="portfolio-container">
+        <div class="section-header fade-in">
+            <span class="section-tag">Previous Engagements</span>
+            <h2>Completed &amp; Active Projects</h2>
+            <p>All projects listed include verifiable completion letters available on request through our procurement portal.</p>
+        </div>
+        <div class="portfolio-filter fade-in">
+            <button class="filter-btn active" onclick="filterPortfolio(this,'all')">All Projects</button>
+            <button class="filter-btn" onclick="filterPortfolio(this,'energy')">Energy</button>
+            <button class="filter-btn" onclick="filterPortfolio(this,'government')">Government</button>
+            <button class="filter-btn" onclick="filterPortfolio(this,'health')">Health</button>
+            <button class="filter-btn" onclick="filterPortfolio(this,'ict')">ICT</button>
+            <button class="filter-btn" onclick="filterPortfolio(this,'construction')">Construction</button>
+        </div>
+        <div class="portfolio-grid fade-in" id="portfolioGrid">
+            <div class="portfolio-card" data-cat="energy"><div class="portfolio-img" style="background:linear-gradient(135deg,#e0e7ff,#c7d2fe);color:var(--accent);"><i class="fas fa-bolt"></i><span class="portfolio-badge completed">Completed</span></div><div class="portfolio-body"><div class="portfolio-cat">Energy</div><h3>Kenya Power Rural Electrification</h3><p>Supply of transformers, cables, and electrical materials for the last-mile connectivity project in Murang'a and Kirinyaga counties.</p><div class="portfolio-stats"><div class="port-stat"><strong>KES 45M</strong><span>Contract Value</span></div><div class="port-stat"><strong>6 Months</strong><span>Duration</span></div><div class="port-stat"><strong>100%</strong><span>Compliance</span></div></div><div class="portfolio-letter"><i class="fas fa-file-alt"></i> Completion Letter Available <i class="fas fa-arrow-right"></i></div></div></div>
+            <div class="portfolio-card" data-cat="government"><div class="portfolio-img" style="background:linear-gradient(135deg,#dcfce7,#bbf7d0);color:var(--success);"><i class="fas fa-building-columns"></i><span class="portfolio-badge active">Active</span></div><div class="portfolio-body"><div class="portfolio-cat">Government</div><h3>County Government Office Supplies Framework</h3><p>3-year framework agreement for stationery, furniture, and equipment across 5 Kirinyaga County departments.</p><div class="portfolio-stats"><div class="port-stat"><strong>KES 28M</strong><span>Annual Value</span></div><div class="port-stat"><strong>3 Years</strong><span>Duration</span></div><div class="port-stat"><strong>99%</strong><span>On-Time</span></div></div><div class="portfolio-letter"><i class="fas fa-file-alt"></i> Performance Report Available <i class="fas fa-arrow-right"></i></div></div></div>
+            <div class="portfolio-card" data-cat="health"><div class="portfolio-img" style="background:linear-gradient(135deg,#fef3c7,#fde68a);color:#d97706;"><i class="fas fa-flask"></i><span class="portfolio-badge completed">Completed</span></div><div class="portfolio-body"><div class="portfolio-cat">Health</div><h3>KEMSA Medical Consumables Supply</h3><p>Supply of medical consumables and PPE to 12 county referral hospitals under a KEMSA framework contract.</p><div class="portfolio-stats"><div class="port-stat"><strong>KES 38M</strong><span>Contract Value</span></div><div class="port-stat"><strong>12 Months</strong><span>Duration</span></div><div class="port-stat"><strong>98%</strong><span>Quality Rating</span></div></div><div class="portfolio-letter"><i class="fas fa-file-alt"></i> Completion Letter Available <i class="fas fa-arrow-right"></i></div></div></div>
+            <div class="portfolio-card" data-cat="ict"><div class="portfolio-img" style="background:linear-gradient(135deg,#ede9fe,#ddd6fe);color:#7c3aed;"><i class="fas fa-server"></i><span class="portfolio-badge completed">Completed</span></div><div class="portfolio-body"><div class="portfolio-cat">ICT</div><h3>KRA ICT Infrastructure Upgrade</h3><p>Supply and installation of 400 workstations, networking equipment, and UPS systems across KRA regional offices.</p><div class="portfolio-stats"><div class="port-stat"><strong>KES 62M</strong><span>Contract Value</span></div><div class="port-stat"><strong>4 Months</strong><span>Duration</span></div><div class="port-stat"><strong>100%</strong><span>Delivered</span></div></div><div class="portfolio-letter"><i class="fas fa-file-alt"></i> Completion Letter Available <i class="fas fa-arrow-right"></i></div></div></div>
+            <div class="portfolio-card" data-cat="construction"><div class="portfolio-img" style="background:linear-gradient(135deg,#fee2e2,#fca5a5);color:#dc2626;"><i class="fas fa-hard-hat"></i><span class="portfolio-badge completed">Completed</span></div><div class="portfolio-body"><div class="portfolio-cat">Construction</div><h3>KeNHA Road Materials Supply</h3><p>Supply of road construction materials including bitumen, aggregate, and drainage materials for a highway upgrading project.</p><div class="portfolio-stats"><div class="port-stat"><strong>KES 89M</strong><span>Contract Value</span></div><div class="port-stat"><strong>8 Months</strong><span>Duration</span></div><div class="port-stat"><strong>100%</strong><span>Spec Compliance</span></div></div><div class="portfolio-letter"><i class="fas fa-file-alt"></i> Completion Letter Available <i class="fas fa-arrow-right"></i></div></div></div>
+            <div class="portfolio-card" data-cat="government"><div class="portfolio-img" style="background:linear-gradient(135deg,#cffafe,#a5f3fc);color:#0891b2;"><i class="fas fa-tractor"></i><span class="portfolio-badge completed">Completed</span></div><div class="portfolio-body"><div class="portfolio-cat">Agriculture</div><h3>KALRO Farm Input Distribution</h3><p>Nationwide distribution of certified seeds and fertilisers to 8,000 smallholder farmers under a government food security programme.</p><div class="portfolio-stats"><div class="port-stat"><strong>KES 34M</strong><span>Contract Value</span></div><div class="port-stat"><strong>3 Months</strong><span>Season</span></div><div class="port-stat"><strong>97%</strong><span>Distribution Rate</span></div></div><div class="portfolio-letter"><i class="fas fa-file-alt"></i> Completion Letter Available <i class="fas fa-arrow-right"></i></div></div></div>
+        </div>
+    </div>
+</div>
+
+<div class="testimonials-section">
+    <div class="testimonials-container">
+        <div class="section-header fade-in">
+            <span class="section-tag">Client Voices</span>
+            <h2>Letters of Reference &amp; Testimonials</h2>
+            <p>Formal feedback from procurement officers and supply chain directors at our key client organisations.</p>
+        </div>
+        <div class="testimonial-grid fade-in">
+            <div class="testimonial-card"><i class="fas fa-quote-right quote-icon"></i><p class="testimonial-text">"Technomasters Limited delivered all transformer units two weeks ahead of the contract deadline, enabling us to connect over 3,000 households to the national grid before the rainy season."</p><div class="testimonial-author"><div class="author-avatar">JK</div><div class="author-info"><h4>John Kamau</h4><p>Procurement Manager, Kenya Power</p><div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+            <div class="testimonial-card"><i class="fas fa-quote-right quote-icon"></i><p class="testimonial-text">"The quality of medical consumables supplied under our framework contract has been consistently excellent. Zero rejections across 12 delivery batches is a remarkable achievement."</p><div class="testimonial-author"><div class="author-avatar">NW</div><div class="author-info"><h4>Nancy Wanjiku</h4><p>Supply Chain Manager, KEMSA</p><div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div>
+            <div class="testimonial-card"><i class="fas fa-quote-right quote-icon"></i><p class="testimonial-text">"We have worked with Technomasters for four consecutive KeNHA contracts. Their understanding of government procurement requirements and their logistics capacity make them a standout supplier."</p><div class="testimonial-author"><div class="author-avatar">DM</div><div class="author-info"><h4>David Mwangi</h4><p>Procurement Director, KeNHA</p><div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div></div></div></div>
+        </div>
+    </div>
+</div>
+
+<div class="cta-banner fade-in">
+    <h2>Request Completion Letters</h2>
+    <p>Procurement officers may request formal reference letters and completion certificates via our portal.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="capability.html" class="btn" style="background:white;color:var(--primary);font-weight:700;"><i class="fas fa-folder-open"></i> Access Document Portal</a>
+        <a href="contact.html" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Procurement Team</a>
+    </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="../js/components.js"></script>
+</body>
+</html>
