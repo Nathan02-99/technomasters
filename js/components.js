@@ -4,15 +4,19 @@
  */
 
 // EMBEDDED NAVBAR HTML 
+// Detect if we're in the /pages subfolder or at root
+const inPages = window.location.pathname.includes('/pages/');
+const root = inPages ? '../' : '';
+const pages = inPages ? '' : 'pages/';
 const NAVBAR_HTML = `
 <div class="nav-container" id="navbar">
     <nav>
-        <a class="logo" href="home.html">
+        <a class="logo" href="../index.html">
             <div class="logo-icon"><i class="fas fa-layer-group"></i></div>
             Technomasters Limited
         </a>
         <ul class="nav-links">
-            <li><a href="home.html"       data-page="home">Home</a></li>
+            <li><a href="../index.html"       data-page="home">Home</a></li>
             <li><a href="about.html"      data-page="about">About Us</a></li>
             <li><a href="services.html"   data-page="services">Services</a></li>
             <li><a href="capability.html" data-page="capability">Capability</a></li>
@@ -28,7 +32,7 @@ const NAVBAR_HTML = `
     <div class="drawer-overlay" onclick="toggleDrawer()"></div>
     <div class="drawer-panel">
         <button class="drawer-close" onclick="toggleDrawer()"><i class="fas fa-times"></i></button>
-        <a href="home.html">Home</a>
+        <a href="../index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="services.html">Services</a>
         <a href="capability.html">Capability</a>
@@ -44,7 +48,7 @@ const FOOTER_HTML = `
 <footer>
     <div class="footer-grid">
         <div class="footer-brand">
-            <a class="logo" href="home.html" style="color:white;margin-bottom:1rem;display:inline-flex;">
+            <a class="logo" href="${root}index.html" style="color:white;margin-bottom:1rem;display:inline-flex;">
                 <div class="logo-icon"><i class="fas fa-layer-group"></i></div>
                 Technomasters Limited
             </a>
@@ -59,31 +63,31 @@ const FOOTER_HTML = `
         <div class="footer-links">
             <h4>Quick Links</h4>
             <ul>
-                <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
-                <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
-                <li><a href="portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
-                <li><a href="capability.html"><i class="fas fa-chevron-right"></i> Tender Portal</a></li>
-                <li><a href="insights.html"><i class="fas fa-chevron-right"></i> Insights</a></li>
+                <li><a href="${pages}about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                <li><a href="${pages}services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                <li><a href="${pages}portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+                <li><a href="${pages}capability.html"><i class="fas fa-chevron-right"></i> Tender Portal</a></li>
+                <li><a href="${pages}insights.html"><i class="fas fa-chevron-right"></i> Insights</a></li>
             </ul>
         </div>
         <div class="footer-links">
             <h4>Services</h4>
             <ul>
-                <li><a href="services.html"><i class="fas fa-chevron-right"></i> General Supplies</a></li>
-                <li><a href="services.html"><i class="fas fa-chevron-right"></i> Construction</a></li>
-                <li><a href="services.html"><i class="fas fa-chevron-right"></i> Medical Supplies</a></li>
-                <li><a href="services.html"><i class="fas fa-chevron-right"></i> ICT Solutions</a></li>
-                <li><a href="services.html"><i class="fas fa-chevron-right"></i> Energy Systems</a></li>
+                <li><a href="${pages}services.html"><i class="fas fa-chevron-right"></i> General Supplies</a></li>
+                <li><a href="${pages}services.html"><i class="fas fa-chevron-right"></i> Construction</a></li>
+                <li><a href="${pages}services.html"><i class="fas fa-chevron-right"></i> Medical Supplies</a></li>
+                <li><a href="${pages}services.html"><i class="fas fa-chevron-right"></i> ICT Solutions</a></li>
+                <li><a href="${pages}services.html"><i class="fas fa-chevron-right"></i> Energy Systems</a></li>
             </ul>
         </div>
         <div class="footer-links">
-            <h4>Contact</h4>
+            <h4>Resources</h4>
             <ul>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> +254 722 863 461</a></li>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> info@tecnomasters.co.ke</a></li>
-                <li><a href="#"><i class="fas fa-chevron-right"></i> Ruiru, Kiambu</a></li>
-                <li><a href="capability.html"><i class="fas fa-chevron-right"></i> Compliance Docs</a></li>
-                <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Company Profile</a></li>
+                <li><a href="${pages}capability.html"><i class="fas fa-chevron-right"></i> Compliance Docs</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                <li><a href="#"><i class="fas fa-chevron-right"></i> Terms of Service</a></li>
+                <li><a href="${pages}contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
             </ul>
         </div>
     </div>
